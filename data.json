@@ -1,496 +1,496 @@
 {
   "meta": {
-    "vintage": "WK NOV 20 2026",
+    "vintage": "WK NOV 27 2026",
     "release": "EIA Weekly Petroleum Status Report",
-    "generated_utc": "2026-12-01T22:26:16Z",
+    "generated_utc": "2026-12-04T08:38:19Z",
     "status": "live",
-    "wti": 82.24
+    "wti": 86.72
   },
   "flows_mbd": {
     "production": 14.1,
-    "crude_imports": 6.2,
-    "refinery_inputs": 17.3,
-    "crude_exports": 3.3,
-    "gasoline_prod": 9.7,
-    "distillate_prod": 5.2,
-    "jet_other_prod": 2.4,
-    "product_supplied": 21.2,
-    "gasoline_supplied": 8.71,
-    "distillate_supplied": 3.92,
-    "jet_supplied": 1.76,
-    "jet_refprod": 1.98,
-    "residual_refprod": 0.35
+    "crude_imports": 5.7,
+    "refinery_inputs": 17.4,
+    "crude_exports": 3.7,
+    "gasoline_prod": 9.6,
+    "distillate_prod": 5.5,
+    "jet_other_prod": 2.2,
+    "product_supplied": 21.4,
+    "gasoline_supplied": 8.65,
+    "distillate_supplied": 4.15,
+    "jet_supplied": 1.45,
+    "jet_refprod": 1.95,
+    "residual_refprod": 0.32
   },
   "stocks_mb": {
-    "commercial_crude": 418.9,
-    "spr": 273.5,
-    "gasoline": 217.7,
-    "distillate": 105.6
+    "commercial_crude": 422.2,
+    "spr": 270.5,
+    "gasoline": 218.8,
+    "distillate": 106.8
   },
   "context": {
-    "refinery_utilization": 97.5,
+    "refinery_utilization": 97.8,
     "spr_released_since_march": 17.5,
-    "crack_spread_321": 33.5,
+    "crack_spread_321": 32.53,
     "spr_capacity": 714
   },
   "history": {
     "production": [
+      14.09,
       14.06,
       14.03,
-      14.01,
-      14.0
+      14.01
     ],
     "crude_imports": [
+      5.7,
       6.25,
       5.58,
-      6.7,
-      6.37
+      6.7
     ],
     "crude_exports": [
+      3.72,
       3.27,
       4.49,
-      3.46,
-      3.67
+      3.46
     ],
     "refinery_inputs": [
+      17.41,
       17.35,
       16.92,
-      17.05,
-      16.73
+      17.05
     ],
     "gasoline_prod": [
+      9.65,
       9.68,
       9.42,
-      9.63,
-      9.7
+      9.63
     ],
     "distillate_prod": [
+      5.53,
       5.22,
       5.23,
-      5.09,
-      5.15
+      5.09
     ],
     "product_supplied": [
+      21.37,
       21.24,
       20.38,
-      19.76,
-      21.96
+      19.76
     ],
     "jet_other_prod": [
+      2.23,
       2.45,
       2.27,
-      2.33,
-      1.88
+      2.33
     ],
     "crude_supply": [
+      19.79,
       20.31,
       19.61,
-      20.71,
-      20.37
+      20.71
     ],
     "commercial_crude": [
+      422.19,
       418.91,
       417.8,
-      414.42,
-      409.76
+      414.42
     ],
     "spr": [
+      270.46,
       273.46,
       276.36,
-      279.54,
-      282.18
+      279.54
     ],
     "gasoline": [
+      218.82,
       217.68,
       215.95,
-      210.76,
-      208.96
+      210.76
     ],
     "distillate": [
+      106.81,
       105.62,
       104.9,
-      103.33,
-      99.26
+      103.33
     ],
     "gasoline_supplied": [
+      8.65,
       8.71,
       8.79,
-      8.77,
-      8.81
+      8.77
     ],
     "distillate_supplied": [
+      4.15,
       3.92,
       3.79,
-      3.41,
-      4.44
+      3.41
     ],
     "jet_supplied": [
+      1.45,
       1.76,
       1.66,
-      1.89,
-      1.73
+      1.89
     ],
     "jet_refprod": [
+      1.95,
       1.98,
       2.07,
-      2.06,
-      1.97
+      2.06
     ],
     "residual_refprod": [
+      0.32,
       0.35,
       0.31,
-      0.33,
-      0.37
+      0.33
     ]
   },
   "ranges_5yr": {
     "production": {
-      "min": 11.6,
-      "avg": 12.84,
+      "min": 11.7,
+      "avg": 12.87,
       "max": 13.81,
       "n": 5
     },
     "crude_imports": {
-      "min": 5.83,
-      "avg": 6.2,
-      "max": 6.6,
+      "min": 5.98,
+      "avg": 6.66,
+      "max": 7.51,
       "n": 5
     },
     "crude_exports": {
-      "min": 2.7,
-      "avg": 4.13,
-      "max": 4.95,
+      "min": 2.27,
+      "avg": 3.58,
+      "max": 4.34,
       "n": 5
     },
     "refinery_inputs": {
-      "min": 15.63,
-      "avg": 16.21,
-      "max": 16.64,
+      "min": 15.79,
+      "avg": 16.47,
+      "max": 16.91,
       "n": 5
     },
     "gasoline_prod": {
-      "min": 9.34,
-      "avg": 9.53,
-      "max": 9.74,
+      "min": 9.06,
+      "avg": 9.48,
+      "max": 9.75,
       "n": 5
     },
     "distillate_prod": {
-      "min": 4.87,
-      "avg": 5.05,
-      "max": 5.31,
+      "min": 4.92,
+      "avg": 5.14,
+      "max": 5.33,
       "n": 5
     },
     "product_supplied": {
-      "min": 18.92,
-      "avg": 19.91,
-      "max": 20.47,
+      "min": 19.61,
+      "avg": 19.85,
+      "max": 20.19,
       "n": 5
     },
     "jet_other_prod": {
-      "min": 0.58,
-      "avg": 1.63,
-      "max": 2.43,
+      "min": 0.71,
+      "avg": 1.85,
+      "max": 2.93,
       "n": 5
     },
     "crude_supply": {
-      "min": 17.43,
-      "avg": 19.04,
-      "max": 20.41,
+      "min": 17.68,
+      "avg": 19.53,
+      "max": 21.32,
       "n": 5
     },
     "commercial_crude": {
-      "min": 419.08,
-      "avg": 431.45,
-      "max": 449.66,
+      "min": 413.9,
+      "avg": 428.54,
+      "max": 445.03,
       "n": 5
     },
     "spr": {
-      "min": 351.59,
-      "avg": 429.01,
-      "max": 602.56,
+      "min": 351.92,
+      "avg": 428.66,
+      "max": 600.87,
       "n": 5
     },
     "gasoline": {
-      "min": 209.9,
-      "avg": 213.9,
-      "max": 218.18,
+      "min": 214.42,
+      "avg": 218.2,
+      "max": 223.6,
       "n": 5
     },
     "distillate": {
-      "min": 110.78,
-      "avg": 114.85,
-      "max": 123.88,
+      "min": 112.05,
+      "avg": 117.97,
+      "max": 126.61,
       "n": 5
     },
     "gasoline_supplied": {
-      "min": 8.21,
-      "avg": 8.51,
-      "max": 8.8,
+      "min": 8.33,
+      "avg": 8.57,
+      "max": 8.96,
       "n": 5
     },
     "distillate_supplied": {
-      "min": 3.01,
-      "avg": 3.59,
-      "max": 4.21,
+      "min": 3.4,
+      "avg": 3.54,
+      "max": 3.76,
       "n": 5
     },
     "jet_supplied": {
-      "min": 1.67,
-      "avg": 1.74,
-      "max": 1.9,
+      "min": 1.22,
+      "avg": 1.47,
+      "max": 1.72,
       "n": 5
     },
     "jet_refprod": {
-      "min": 1.44,
-      "avg": 1.71,
-      "max": 1.89,
+      "min": 1.47,
+      "avg": 1.72,
+      "max": 1.83,
       "n": 5
     },
     "residual_refprod": {
-      "min": 0.21,
-      "avg": 0.28,
-      "max": 0.33,
+      "min": 0.22,
+      "avg": 0.27,
+      "max": 0.35,
       "n": 5
     }
   },
   "padd_stocks_crude": {
-    "padd1": 8.3,
-    "padd2": 107.3,
-    "padd3": 234.7,
+    "padd1": 8.1,
+    "padd2": 106.8,
+    "padd3": 237.9,
     "padd4": 24.9,
-    "padd5": 43.6,
-    "cushing": 25.6
+    "padd5": 44.5,
+    "cushing": 25.0
   },
   "padd_stocks_crude_5yr": {
     "padd1": {
-      "min": 7.33,
-      "avg": 8.68,
-      "max": 10.18,
+      "min": 7.18,
+      "avg": 8.27,
+      "max": 9.31,
       "n": 5
     },
     "padd2": {
-      "min": 100.91,
-      "avg": 107.52,
-      "max": 113.29,
+      "min": 100.96,
+      "avg": 107.91,
+      "max": 114.42,
       "n": 5
     },
     "padd3": {
-      "min": 230.13,
-      "avg": 242.24,
-      "max": 256.37,
+      "min": 226.51,
+      "avg": 239.46,
+      "max": 250.71,
       "n": 5
     },
     "padd4": {
-      "min": 23.56,
-      "avg": 24.36,
-      "max": 25.04,
+      "min": 23.82,
+      "avg": 24.35,
+      "max": 25.0,
       "n": 5
     },
     "padd5": {
-      "min": 47.06,
-      "avg": 48.63,
-      "max": 50.04,
+      "min": 46.53,
+      "avg": 48.55,
+      "max": 49.94,
       "n": 5
     },
     "cushing": {
-      "min": 21.75,
-      "avg": 25.3,
-      "max": 28.54,
+      "min": 21.3,
+      "avg": 25.98,
+      "max": 30.92,
       "n": 5
     }
   },
   "padd_refinery_inputs": {
     "padd1": 0.8,
-    "padd2": 4.2,
-    "padd3": 9.8,
+    "padd2": 4.1,
+    "padd3": 9.9,
     "padd4": 0.6,
-    "padd5": 2.0
+    "padd5": 1.9
   },
   "padd_refinery_inputs_5yr": {
     "padd1": {
-      "min": 0.73,
+      "min": 0.74,
       "avg": 0.78,
-      "max": 0.84,
+      "max": 0.86,
       "n": 5
     },
     "padd2": {
-      "min": 3.6,
-      "avg": 3.82,
-      "max": 4.0,
+      "min": 3.84,
+      "avg": 3.95,
+      "max": 4.02,
       "n": 5
     },
     "padd3": {
-      "min": 8.41,
-      "avg": 8.92,
-      "max": 9.19,
+      "min": 8.35,
+      "avg": 9.01,
+      "max": 9.49,
       "n": 5
     },
     "padd4": {
-      "min": 0.56,
-      "avg": 0.58,
-      "max": 0.6,
+      "min": 0.57,
+      "avg": 0.59,
+      "max": 0.61,
       "n": 5
     },
     "padd5": {
-      "min": 1.9,
-      "avg": 2.1,
-      "max": 2.25,
+      "min": 1.91,
+      "avg": 2.14,
+      "max": 2.31,
       "n": 5
     }
   },
   "padd_gasoline_prod": {
-    "padd1": 3.2,
-    "padd2": 2.5,
-    "padd3": 2.2,
+    "padd1": 2.9,
+    "padd2": 2.4,
+    "padd3": 2.0,
     "padd4": 0.4,
-    "padd5": 1.2
+    "padd5": 1.3
   },
   "padd_gasoline_prod_5yr": {
     "padd1": {
-      "min": 3.1,
-      "avg": 3.15,
-      "max": 3.23,
+      "min": 2.95,
+      "avg": 3.03,
+      "max": 3.1,
       "n": 5
     },
     "padd2": {
-      "min": 2.4,
-      "avg": 2.47,
-      "max": 2.5,
-      "n": 5
-    },
-    "padd3": {
-      "min": 2.08,
-      "avg": 2.25,
+      "min": 2.32,
+      "avg": 2.37,
       "max": 2.4,
       "n": 5
     },
+    "padd3": {
+      "min": 2.12,
+      "avg": 2.23,
+      "max": 2.33,
+      "n": 5
+    },
     "padd4": {
-      "min": 0.32,
-      "avg": 0.34,
+      "min": 0.34,
+      "avg": 0.35,
       "max": 0.36,
       "n": 5
     },
     "padd5": {
-      "min": 1.28,
-      "avg": 1.37,
-      "max": 1.44,
+      "min": 1.33,
+      "avg": 1.36,
+      "max": 1.42,
       "n": 5
     }
   },
   "padd_distillate_prod": {
     "padd1": 0.3,
-    "padd2": 1.3,
-    "padd3": 3.0,
+    "padd2": 1.4,
+    "padd3": 3.2,
     "padd4": 0.2,
     "padd5": 0.4
   },
   "padd_distillate_prod_5yr": {
     "padd1": {
-      "min": 0.19,
-      "avg": 0.23,
+      "min": 0.21,
+      "avg": 0.24,
       "max": 0.28,
       "n": 5
     },
     "padd2": {
-      "min": 1.16,
-      "avg": 1.21,
-      "max": 1.26,
+      "min": 1.21,
+      "avg": 1.26,
+      "max": 1.31,
       "n": 5
     },
     "padd3": {
-      "min": 2.75,
-      "avg": 2.94,
-      "max": 3.13,
+      "min": 2.72,
+      "avg": 2.95,
+      "max": 3.14,
       "n": 5
     },
     "padd4": {
       "min": 0.17,
-      "avg": 0.19,
+      "avg": 0.2,
       "max": 0.23,
       "n": 5
     },
     "padd5": {
-      "min": 0.41,
-      "avg": 0.48,
-      "max": 0.56,
+      "min": 0.43,
+      "avg": 0.49,
+      "max": 0.55,
       "n": 5
     }
   },
   "padd_gasoline_stocks": {
-    "padd1": 52.6,
-    "padd2": 46.0,
-    "padd3": 84.5,
-    "padd4": 7.3,
-    "padd5": 27.3
+    "padd1": 53.2,
+    "padd2": 47.8,
+    "padd3": 83.4,
+    "padd4": 7.4,
+    "padd5": 27.1
   },
   "padd_gasoline_stocks_5yr": {
     "padd1": {
-      "min": 48.84,
-      "avg": 50.99,
-      "max": 54.72,
+      "min": 48.01,
+      "avg": 52.49,
+      "max": 56.97,
       "n": 5
     },
     "padd2": {
-      "min": 44.59,
-      "avg": 45.18,
-      "max": 46.52,
+      "min": 44.87,
+      "avg": 46.47,
+      "max": 48.38,
       "n": 5
     },
     "padd3": {
-      "min": 81.08,
-      "avg": 82.45,
-      "max": 84.95,
+      "min": 81.14,
+      "avg": 83.87,
+      "max": 87.53,
       "n": 5
     },
     "padd4": {
-      "min": 6.88,
-      "avg": 7.53,
-      "max": 7.87,
+      "min": 7.09,
+      "avg": 7.72,
+      "max": 8.27,
       "n": 5
     },
     "padd5": {
-      "min": 26.84,
-      "avg": 27.76,
-      "max": 29.94,
+      "min": 26.3,
+      "avg": 27.65,
+      "max": 30.73,
       "n": 5
     }
   },
   "padd_distillate_stocks": {
-    "padd1": 24.2,
-    "padd2": 23.3,
-    "padd3": 43.9,
-    "padd4": 3.1,
-    "padd5": 11.1
+    "padd1": 25.6,
+    "padd2": 23.7,
+    "padd3": 43.1,
+    "padd4": 3.3,
+    "padd5": 11.2
   },
   "padd_distillate_stocks_5yr": {
     "padd1": {
-      "min": 26.59,
-      "avg": 31.47,
-      "max": 41.62,
+      "min": 26.31,
+      "avg": 32.91,
+      "max": 44.48,
       "n": 5
     },
     "padd2": {
-      "min": 23.35,
-      "avg": 25.46,
-      "max": 26.55,
+      "min": 24.94,
+      "avg": 26.86,
+      "max": 27.44,
       "n": 5
     },
     "padd3": {
-      "min": 40.34,
-      "avg": 42.69,
-      "max": 46.19,
+      "min": 38.96,
+      "avg": 42.45,
+      "max": 45.44,
       "n": 5
     },
     "padd4": {
-      "min": 3.37,
-      "avg": 3.64,
-      "max": 3.92,
+      "min": 3.64,
+      "avg": 3.81,
+      "max": 4.08,
       "n": 5
     },
     "padd5": {
-      "min": 11.21,
-      "avg": 11.59,
-      "max": 12.3,
+      "min": 11.5,
+      "avg": 11.94,
+      "max": 12.88,
       "n": 5
     }
   },
@@ -508,9 +508,9 @@
   "production_by_state": {},
   "natural_gas": {
     "meta": {
-      "vintage": "WK NOV 20 2026",
-      "henry_hub": 3.3,
-      "henry_hub_date": "2026-11-24",
+      "vintage": "WK NOV 27 2026",
+      "henry_hub": 3.14,
+      "henry_hub_date": "2026-12-01",
       "status": "live"
     },
     "flows_bcfd": {
@@ -523,27 +523,27 @@
       "mexico_exports": 7.7
     },
     "stocks_bcf": {
-      "working_gas": 3858.0,
+      "working_gas": 3834.0,
       "regional": {
-        "east": 919.0,
-        "midwest": 1117.0,
-        "south_central": 1256.0,
-        "mountain": 264.0,
-        "pacific": 302.0
+        "east": 915.0,
+        "midwest": 1104.0,
+        "south_central": 1257.0,
+        "mountain": 259.0,
+        "pacific": 299.0
       }
     },
     "history": {
       "working_gas": [
+        3834.0,
         3858.0,
         3882.0,
-        3862.0,
-        3801.0
+        3862.0
       ],
       "henry_hub": [
-        3.3,
-        3.1,
-        3.0,
-        2.63
+        3.14,
+        3.28,
+        3.2,
+        2.89
       ],
       "supply": [
         113,
@@ -560,9 +560,9 @@
     },
     "ranges_5yr": {
       "working_gas": {
-        "min": 3483.0,
-        "avg": 3754.8,
-        "max": 3967.0,
+        "min": 3462.0,
+        "avg": 3707.2,
+        "max": 3937.0,
         "n": 5
       },
       "supply": {
@@ -611,6 +611,9 @@
       "distributed_twh": 102.0,
       "by_state": {
         "ca": 57.0,
+        "tx": 80.0,
+        "fl": 28.0,
+        "nc": 13.0,
         "az_nv": 33.0
       },
       "utility_gw": 172.0,
